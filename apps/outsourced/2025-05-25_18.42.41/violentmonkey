@@ -1,0 +1,463 @@
+{
+  "scripts": {
+    "Torn Sticky Sidebar": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/505297-torn-sticky-sidebar",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/505297/Torn%20Sticky%20Sidebar.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": true,
+        "shouldUpdate": 1,
+        "removed": 0
+      },
+      "position": 1,
+      "lastModified": 1748147948217,
+      "lastUpdated": 1748147894328
+    },
+    "TornBuddy": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/496998-tornbuddy",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/496998/TornBuddy.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "shouldUpdate": 1,
+        "removed": 0
+      },
+      "position": 2,
+      "lastModified": 1748148411035,
+      "lastUpdated": 1748148411035
+    },
+    "shoplifting-watcher": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "lastInstallURL": "https://update.greasyfork.org/scripts/484701/shoplifting-watcher.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "removed": 0,
+        "shouldUpdate": 2
+      },
+      "position": 3,
+      "lastModified": 1747901127159,
+      "lastUpdated": 1747901127159
+    },
+    "Torn Crimes Rewards Value": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/476788-torn-crimes-rewards-value",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/476788/Torn%20Crimes%20Rewards%20Value.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "removed": 0,
+        "shouldUpdate": 1
+      },
+      "position": 4,
+      "lastModified": 1747898997623,
+      "lastUpdated": 1747898997623
+    },
+    "Crime Morale": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/515557-crime-morale",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/515557/Crime%20Morale.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "removed": 0,
+        "shouldUpdate": 1
+      },
+      "position": 5,
+      "lastModified": 1748092966255,
+      "lastUpdated": 1747898904545
+    },
+    "Pickpocket J.A.R.V.I.S.": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "lastInstallURL": "https://update.greasyfork.org/scripts/477842/Pickpocket%20JARVIS.user.js",
+        "pathMap": {},
+        "from": "https://greasyfork.org/en/scripts/477842-pickpocket-j-a-r-v-i-s"
+      },
+      "config": {
+        "enabled": true,
+        "shouldUpdate": 1,
+        "removed": 0
+      },
+      "position": 6,
+      "lastModified": 1748169023730,
+      "lastUpdated": 1748168905106
+    },
+    "Disposal J.A.R.V.I.S.": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/480866-disposal-j-a-r-v-i-s",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/480866/Disposal%20JARVIS.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "removed": 0,
+        "shouldUpdate": 1
+      },
+      "position": 7,
+      "lastModified": 1747898005831,
+      "lastUpdated": 1747898005831
+    },
+    "Bootlegging Auto Genre Select": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/531715-bootlegging-auto-genre-select",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/531715/Bootlegging%20Auto%20Genre%20Select.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "removed": 0,
+        "shouldUpdate": 1
+      },
+      "position": 8,
+      "lastModified": 1747897803508,
+      "lastUpdated": 1747897787722
+    },
+    "Bazaars in Item Market Powered by TornW3B": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/527616-bazaars-in-item-market-powered-by-tornw3b",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/527616/Bazaars%20in%20Item%20Market%20Powered%20by%20TornW3B.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "shouldUpdate": 1,
+        "removed": 0
+      },
+      "position": 9,
+      "lastModified": 1748149438839,
+      "lastUpdated": 1748149438839
+    },
+    "Snickelmarket": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/519717-snickelmarket",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/519717/Snickelmarket.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": true,
+        "removed": 0,
+        "shouldUpdate": 1
+      },
+      "position": 10,
+      "lastModified": 1747898649893,
+      "lastUpdated": 1747898577162
+    },
+    "Torn Crimes Scamming Timers": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/506966-torn-crimes-scamming-timers",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/506966/Torn%20Crimes%20Scamming%20Timers.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "removed": 0,
+        "shouldUpdate": 1
+      },
+      "position": 11,
+      "lastModified": 1747898872005,
+      "lastUpdated": 1747898872005
+    },
+    "Torn Crimes Cracking Difficulty": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/487027-torn-crimes-cracking-difficulty",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/487027/Torn%20Crimes%20Cracking%20Difficulty.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "removed": 0,
+        "shouldUpdate": 1
+      },
+      "position": 12,
+      "lastModified": 1748094133340,
+      "lastUpdated": 1748094133340
+    },
+    "torn-cracking": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "lastInstallURL": "https://update.greasyfork.org/scripts/500382/torn-cracking.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": true,
+        "removed": 0,
+        "shouldUpdate": 2
+      },
+      "position": 13,
+      "lastModified": 1748095065317,
+      "lastUpdated": 1748095040518
+    },
+    "scam-range": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "lastInstallURL": "https://gist.github.com/vaguelyUsefulCode/734cb408dd126fc0caf615f526481f2f/raw/scamrange.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "shouldUpdate": 1,
+        "removed": 0
+      },
+      "position": 14,
+      "lastModified": 1748149298704,
+      "lastUpdated": 1748149298704
+    },
+    "Torn Pickpocketing Target Filter": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/de/scripts/533555-torn-pickpocketing-target-filter",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/533555/Torn%20Pickpocketing%20Target%20Filter.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "shouldUpdate": 1,
+        "removed": 0
+      },
+      "position": 15,
+      "lastModified": 1748169350615,
+      "lastUpdated": 1748146647361
+    },
+    "torn-crime-crack-helper": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/482828-torn-crime-crack-helper",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/482828/torn-crime-crack-helper.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "removed": 0,
+        "shouldUpdate": 1
+      },
+      "position": 16,
+      "lastModified": 1748169350615,
+      "lastUpdated": 1748094427467
+    },
+    "Crime Value Per Nerve": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "https://greasyfork.org/en/scripts/489004-crime-value-per-nerve/code",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/489004/Crime%20Value%20Per%20Nerve.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": 1,
+        "removed": 0,
+        "shouldUpdate": 1
+      },
+      "position": 17,
+      "lastModified": 1748169350615,
+      "lastUpdated": 1748094218597
+    },
+    "Torn Pickpocketing Sorter": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "from": "chrome://newtab/",
+        "lastInstallURL": "https://update.greasyfork.org/scripts/480283/Torn%20Pickpocketing%20Sorter.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": false,
+        "shouldUpdate": 1,
+        "removed": 0
+      },
+      "position": 15,
+      "lastModified": 1748169376511,
+      "lastUpdated": 1748146909586
+    },
+    "Cyclist Ring Enhanced": {
+      "custom": {
+        "origInclude": true,
+        "origExclude": true,
+        "origMatch": true,
+        "origExcludeMatch": true,
+        "lastInstallURL": "https://raw.githubusercontent.com/QueenLunara/Cyclist-RingGUI/refs/heads/main/Cyclist-RingGUI.user.js",
+        "pathMap": {}
+      },
+      "config": {
+        "enabled": false,
+        "removed": 0,
+        "shouldUpdate": 1
+      },
+      "position": 7,
+      "lastModified": 1748169380096,
+      "lastUpdated": 1747913003246
+    }
+  },
+  "settings": {
+    "isApplied": true,
+    "blacklist": "file://*/*",
+    "blacklistNet": "file://*/*",
+    "popupWidth": 320,
+    "updateEnabledScriptsOnly": true,
+    "autoUpdate": 1,
+    "lastUpdate": 1748092193370,
+    "lastModified": 1748169312624,
+    "showBadge": "unique",
+    "badgeColor": "#880088",
+    "badgeColorBlocked": "#888888",
+    "exportValues": true,
+    "exportNameTemplate": "[violentmonkey]_YYYY-MM-DD_HH.mm.ss",
+    "expose": {
+      "greasyfork%2Eorg": true,
+      "sleazyfork%2Eorg": false
+    },
+    "closeAfterInstall": false,
+    "editAfterInstall": false,
+    "helpForLocalFile": true,
+    "trackLocalFile": false,
+    "autoReload": false,
+    "features": null,
+    "syncScriptStatus": true,
+    "customCSS": "",
+    "importScriptData": true,
+    "importSettings": true,
+    "notifyUpdates": false,
+    "notifyUpdatesGlobal": false,
+    "version": 1,
+    "defaultInjectInto": "auto",
+    "ffInject": true,
+    "xhrInject": false,
+    "filters": {
+      "searchScope": "name",
+      "showOrder": false,
+      "sort": "exec",
+      "viewSingleColumn": false,
+      "viewTable": false
+    },
+    "filtersPopup": {
+      "sort": "exec",
+      "enabledFirst": false,
+      "groupRunAt": true,
+      "hideDisabled": ""
+    },
+    "editor": {
+      "killTrailingSpaceOnSave": true,
+      "showTrailingSpace": true,
+      "autocompleteOnTyping": 100,
+      "lineWrapping": false,
+      "indentWithTabs": false,
+      "indentUnit": 2,
+      "tabSize": 2,
+      "undoDepth": 500
+    },
+    "editorTheme": "",
+    "editorThemeName": null,
+    "editorWindow": false,
+    "editorWindowPos": {},
+    "editorWindowSimple": true,
+    "scriptTemplate": "// ==UserScript==\n// @name        New script {{name}}\n// @namespace   Violentmonkey Scripts\n// @match       {{url}}\n// @grant       none\n// @version     1.0\n// @author      -\n// @description {{date}}\n// ==/UserScript==\n",
+    "showAdvanced": true,
+    "valueEditor": {
+      "autocompleteOnTyping": 100,
+      "lineWrapping": false,
+      "indentWithTabs": false,
+      "indentUnit": 2,
+      "tabSize": 2,
+      "undoDepth": 500
+    },
+    "uiTheme": ""
+  },
+  "values": {
+    "https-3a-2f-2fgithub.com-2ftobytorn-0aCrime-20Morale-0a": {
+      "morale": "n100"
+    },
+    "http-3a-2f-2ftampermonkey.net-2f-0aBazaars-20in-20Item-20Market-20Powered-20by-20TornW3B-0a": {
+      "lastDailyCleanup": "s1748149450566",
+      "tornBazaarCache_1123": "s{\"timestamp\":1748164424364,\"data\":{\"listings\":[{\"item_id\":1123,\"player_id\":3241785,\"player_name\":\"Canuckboy\",\"quantity\":1,\"price\":550,\"updated\":1748164320},{\"item_id\":1123,\"player_id\":3437060,\"player_name\":\"FlaXoR\",\"quantity\":2,\"price\":750,\"updated\":1748164200},{\"item_id\":1123,\"player_id\":3684337,\"player_name\":\"Feistyfee\",\"quantity\":88,\"price\":799,\"updated\":1748164380},{\"item_id\":1123,\"player_id\":2321305,\"player_name\":\"VladBull\",\"quantity\":82,\"price\":859,\"updated\":1748164380},{\"item_id\":1123,\"player_id\":3478224,\"player_name\":\"Bromedy\",\"quantity\":5,\"price\":900,\"updated\":1748164081},{\"item_id\":1123,\"player_id\":3594032,\"player_name\":\"Nu2This\",\"quantity\":600,\"price\":1000,\"updated\":1748164082},{\"item_id\":1123,\"player_id\":2697665,\"player_name\":\"Skell\",\"quantity\":6,\"price\":1000,\"updated\":1748164380},{\"item_id\":1123,\"player_id\":3409548,\"player_name\":\"Mr_Orange\",\"quantity\":1725,\"price\":1000,\"updated\":1748164321},{\"item_id\":1123,\"player_id\":3676143,\"player_name\":\"terra95\",\"quantity\":8,\"price\":1020,\"updated\":1748164200},{\"item_id\":1123,\"player_id\":3602729,\"player_name\":\"Ellaphant\",\"quantity\":25,\"price\":1200,\"updated\":1748164320},{\"item_id\":1123,\"player_id\":2879103,\"player_name\":\"ApothicAri\",\"quantity\":4,\"price\":1200,\"updated\":1748164381},{\"item_id\":1123,\"player_id\":3558982,\"player_name\":\"GlesgaNed\",\"quantity\":26,\"price\":1500,\"updated\":1748164380},{\"item_id\":1123,\"player_id\":3635821,\"player_name\":\"Klopi\",\"quantity\":403,\"price\":1600,\"updated\":1748164200},{\"item_id\":1123,\"player_id\":3718561,\"player_name\":\"AnuragTheSher\",\"quantity\":6,\"price\":1900,\"updated\":1748164140},{\"item_id\":1123,\"player_id\":3154834,\"player_name\":\"Deadbody408\",\"quantity\":284999,\"price\":2000,\"updated\":1748164380},{\"item_id\":1123,\"player_id\":2684774,\"player_name\":\"ThunderBlitz\",\"quantity\":201,\"price\":2467,\"updated\":1748164201},{\"item_id\":1123,\"player_id\":3278152,\"player_name\":\"Shinku\",\"quantity\":1000,\"price\":3000,\"updated\":1748164320},{\"item_id\":1123,\"player_id\":3272250,\"player_name\":\"CertifiedOutCas\",\"quantity\":3903,\"price\":4999,\"updated\":1748164320},{\"item_id\":1123,\"player_id\":2508345,\"player_name\":\"ArcusLex\",\"quantity\":190,\"price\":7000,\"updated\":1748164321},{\"item_id\":1123,\"player_id\":539752,\"player_name\":\"Garrincha\",\"quantity\":719,\"price\":10000,\"updated\":1748164381},{\"item_id\":1123,\"player_id\":2947869,\"player_name\":\"Mystic_Martial\",\"quantity\":57,\"price\":15000,\"updated\":1748164201},{\"item_id\":1123,\"player_id\":1602711,\"player_name\":\"Drixxum\",\"quantity\":720,\"price\":1000000,\"updated\":1748164321},{\"item_id\":1123,\"player_id\":2754627,\"player_name\":\"xiansakana\",\"quantity\":1,\"price\":50001111,\"updated\":1748164141}]}}",
+      "tornBazaarCache_1125": "s{\"timestamp\":1748164683821,\"data\":{\"listings\":[{\"item_id\":1125,\"player_id\":3729467,\"player_name\":\"Mugsy-\",\"quantity\":6,\"price\":1500,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":3241785,\"player_name\":\"Canuckboy\",\"quantity\":1,\"price\":1700,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":3437060,\"player_name\":\"FlaXoR\",\"quantity\":40,\"price\":1750,\"updated\":1748164560},{\"item_id\":1125,\"player_id\":2042404,\"player_name\":\"Hyperreal\",\"quantity\":8996,\"price\":1793,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":3532349,\"player_name\":\"C444\",\"quantity\":75,\"price\":1800,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":3757559,\"player_name\":\"Burak0kty\",\"quantity\":1,\"price\":1854,\"updated\":1748164620},{\"item_id\":1125,\"player_id\":3120623,\"player_name\":\"snowfall06\",\"quantity\":7,\"price\":1888,\"updated\":1748164380},{\"item_id\":1125,\"player_id\":2321305,\"player_name\":\"VladBull\",\"quantity\":10489,\"price\":1896,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":2684392,\"player_name\":\"H3llgirl\",\"quantity\":50,\"price\":1900,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":3740595,\"player_name\":\"ForgottenThief\",\"quantity\":100,\"price\":1900,\"updated\":1748164620},{\"item_id\":1125,\"player_id\":3408327,\"player_name\":\"BAD-2-THE-BONE\",\"quantity\":72,\"price\":1900,\"updated\":1748164560},{\"item_id\":1125,\"player_id\":3257278,\"player_name\":\"Iamsocoolfr\",\"quantity\":200,\"price\":1900,\"updated\":1748164621},{\"item_id\":1125,\"player_id\":3357431,\"player_name\":\"Rakajaka\",\"quantity\":231,\"price\":1927,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":3455318,\"player_name\":\"Tahmores\",\"quantity\":20,\"price\":2000,\"updated\":1748164381},{\"item_id\":1125,\"player_id\":2697665,\"player_name\":\"Skell\",\"quantity\":10,\"price\":2000,\"updated\":1748164620},{\"item_id\":1125,\"player_id\":2086976,\"player_name\":\"IROverRated\",\"quantity\":28,\"price\":2012,\"updated\":1748164442},{\"item_id\":1125,\"player_id\":2373781,\"player_name\":\"Goddess-Macha\",\"quantity\":10,\"price\":2100,\"updated\":1748164380},{\"item_id\":1125,\"player_id\":3515024,\"player_name\":\"PinkFish\",\"quantity\":800,\"price\":2100,\"updated\":1748164500},{\"item_id\":1125,\"player_id\":2308239,\"player_name\":\"Malgarth\",\"quantity\":8624,\"price\":2100,\"updated\":1748164381},{\"item_id\":1125,\"player_id\":3281931,\"player_name\":\"WTV1\",\"quantity\":2500,\"price\":2100,\"updated\":1748164621},{\"item_id\":1125,\"player_id\":3470432,\"player_name\":\"Riftanity\",\"quantity\":20,\"price\":2154,\"updated\":1748164681},{\"item_id\":1125,\"player_id\":3462286,\"player_name\":\"Skarr02\",\"quantity\":40,\"price\":2160,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":2980531,\"player_name\":\"Klopps\",\"quantity\":173,\"price\":2200,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":3608714,\"player_name\":\"FItFullSend\",\"quantity\":3932,\"price\":2250,\"updated\":1748164500},{\"item_id\":1125,\"player_id\":2958166,\"player_name\":\"Obi-Bun-Cannobi\",\"quantity\":9,\"price\":2277,\"updated\":1748164620},{\"item_id\":1125,\"player_id\":3460072,\"player_name\":\"The_Djinn\",\"quantity\":10,\"price\":2400,\"updated\":1748164620},{\"item_id\":1125,\"player_id\":3642157,\"player_name\":\"Brutus5149\",\"quantity\":24,\"price\":2400,\"updated\":1748164443},{\"item_id\":1125,\"player_id\":3602729,\"player_name\":\"Ellaphant\",\"quantity\":125,\"price\":2400,\"updated\":1748164681},{\"item_id\":1125,\"player_id\":2982436,\"player_name\":\"pitayah\",\"quantity\":80,\"price\":2400,\"updated\":1748164381},{\"item_id\":1125,\"player_id\":3586641,\"player_name\":\"Timmeeyy\",\"quantity\":34,\"price\":2600,\"updated\":1748164681},{\"item_id\":1125,\"player_id\":3478224,\"player_name\":\"Bromedy\",\"quantity\":9,\"price\":2750,\"updated\":1748164441},{\"item_id\":1125,\"player_id\":3336460,\"player_name\":\"QuackQuackYu\",\"quantity\":100,\"price\":2759,\"updated\":1748164681},{\"item_id\":1125,\"player_id\":3676143,\"player_name\":\"terra95\",\"quantity\":6,\"price\":2894,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":3669642,\"player_name\":\"Shaunzee\",\"quantity\":50,\"price\":2979,\"updated\":1748164681},{\"item_id\":1125,\"player_id\":3249836,\"player_name\":\"Chawarma\",\"quantity\":100,\"price\":3000,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":3409548,\"player_name\":\"Mr_Orange\",\"quantity\":17798,\"price\":3700,\"updated\":1748164681},{\"item_id\":1125,\"player_id\":3278152,\"player_name\":\"Shinku\",\"quantity\":1000,\"price\":4000,\"updated\":1748164680},{\"item_id\":1125,\"player_id\":3635821,\"player_name\":\"Klopi\",\"quantity\":485,\"price\":4500,\"updated\":1748164560},{\"item_id\":1125,\"player_id\":3572913,\"player_name\":\"keegzy123\",\"quantity\":10,\"price\":4600,\"updated\":1748164500},{\"item_id\":1125,\"player_id\":2746485,\"player_name\":\"SilverSaiyan\",\"quantity\":457,\"price\":5000,\"updated\":1748164441},{\"item_id\":1125,\"player_id\":3372639,\"player_name\":\"BigMagicBob\",\"quantity\":58,\"price\":5000,\"updated\":1748164441},{\"item_id\":1125,\"player_id\":3611300,\"player_name\":\"ZhuoWei\",\"quantity\":1000,\"price\":7000,\"updated\":1748164501},{\"item_id\":1125,\"player_id\":3343005,\"player_name\":\"SENA1\",\"quantity\":20,\"price\":9999,\"updated\":1748164620},{\"item_id\":1125,\"player_id\":2754627,\"player_name\":\"xiansakana\",\"quantity\":1,\"price\":700000,\"updated\":1748164501},{\"item_id\":1125,\"player_id\":3008038,\"player_name\":\"Celeste\",\"quantity\":1,\"price\":1000000,\"updated\":1748164442},{\"item_id\":1125,\"player_id\":2674894,\"player_name\":\"xlShortylx\",\"quantity\":6,\"price\":1000000,\"updated\":1748164681},{\"item_id\":1125,\"player_id\":3239181,\"player_name\":\"Madpup\",\"quantity\":700,\"price\":1000000,\"updated\":1748164442}]}}",
+      "visited_1123_3241785": "s{\"lastClickedUpdated\":1748164320}",
+      "visited_1125_3729467": "s{\"lastClickedUpdated\":1748164680}"
+    },
+    "http-3a-2f-2ftampermonkey.net-2f-0aTorn-20Pickpocketing-20Target-20Filter-0a": {
+      "pickpocketingAudioAlertState_v1": "o{\"businessman\":false,\"businesswoman\":false,\"classy lady\":false,\"cyclist\":true,\"drunk man\":false,\"drunk woman\":false,\"elderly man\":false,\"elderly woman\":false,\"gang member\":false,\"homeless person\":false,\"jogger\":false,\"junkie\":true,\"laborer\":false,\"mobster\":false,\"police officer\":false,\"postal worker\":false,\"rich kid\":false,\"sex worker\":false,\"student\":false,\"thug\":false,\"young man\":false,\"young woman\":false}",
+      "pickpocketingAudioCollapsedState_v1": "btrue",
+      "pickpocketingFilterCollapsedState_v1": "btrue",
+      "pickpocketingFilterState_v1_lc": "o{\"businessman\":true,\"businesswoman\":true,\"classy lady\":true,\"cyclist\":true,\"drunk man\":true,\"drunk woman\":true,\"elderly man\":true,\"elderly woman\":true,\"gang member\":true,\"homeless person\":true,\"jogger\":true,\"junkie\":true,\"laborer\":true,\"mobster\":true,\"police officer\":true,\"postal worker\":true,\"rich kid\":true,\"sex worker\":true,\"student\":true,\"thug\":true,\"young man\":false,\"young woman\":false}",
+      "pickpocketingSixfoldAudioState_v1": "btrue"
+    },
+    "nodelore.torn.crack-2dhelper-0atorn-2dcrime-2dcrack-2dhelper-0a": {
+      "CRACKER_HELPER_STORAGE": "o{\"source\":\"https://raw.githubusercontent.com/danielmiessler/SecLists/master/Passwords/Common-Credentials/10-million-password-list-top-1000000.txt\",\"data\":[\"404: Not Found\"]}"
+    },
+    "cazy.torn.ring-0aCyclist-20Ring-20Enhanced-0a": {
+      "audioUnlocked": "btrue",
+      "enableAlerts": "btrue",
+      "savedTargets": "o[\"Cyclist\",\"Thug\",\"Sex worker\",\"Elderly man\",\"Young woman\",\"Classy lady\",\"Drunk woman\",\"Homeless person\",\"Young man\",\"Jogger\",\"Laborer\",\"Businesswoman\",\"Businessman\",\"Gang member\",\"Student\"]",
+      "selectedTargets": "o[\"Drunk woman\",\"Homeless person\",\"Cyclist\"]"
+    }
+  }
+}
